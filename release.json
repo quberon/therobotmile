@@ -1,0 +1,9 @@
+{
+  "confirmations": {
+    "supplied_image_and_brand_rights_cleared": false,
+    "robot_image_caption_reviewed_after_clearance": false,
+    "legal_operator_and_privacy_details_completed": false,
+    "social_profile_destinations_owner_checked": false,
+    "event_status_rechecked_before_launch": false
+  }
+}

@@ -1,0 +1,18 @@
+THE ROBOT MILE — INTERNATIONAL INVITATION IMAGE
+
+Created: December 9, 2026
+Mode: New image generation through the built-in image-generation tool.
+Reference images: None.
+Settings: Opaque background; other tool settings left at defaults.
+Output: site/assets/international-flags-sphere.png
+Dimensions: 1774 × 887 pixels.
+Usage: International invitation section. Displayed at a smaller size beside invitation copy; no visible caption, as requested by the user.
+The generated scene is illustrative. It is not a photograph of an actual event or evidence of any venue or team commitment.
+
+FINAL PROMPT
+
+Use case: ads-marketing. Asset type: a premium cinematic website banner for The Robot Mile, an international physical-AI and humanoid autonomy challenge. Create a brand-new photorealistic concept illustration in a wide landscape 2:1 composition. Three silver flagpoles side by side in the foreground, all equally tall: United States flag on the left, flag of China in the middle, European Union flag on the right. Correct flag patterns and colors, each flag clearly visible, gently billowing in a light breeze with realistic soft fabric folds, not turbulent. Include the pole tops and enough pole length to establish all three as freestanding flagpoles; do not crop the flags. The Las Vegas Sphere is recognizable in the background, slightly softly focused, glowing midnight blue and silver with a subtle warm gold light pattern; no advertisements, text, slogans, event names or logos on the Sphere. Dusk/night atmosphere, deep navy sky, silver architectural lights, small golden yellow and red highlights. Sophisticated international motorsport and advanced technology aesthetic, believable photographic lighting, refined and confident. No people, no race teams, no crowds, no grandstands or implied actual event. Keep the three flags dominant and equally prominent with the Sphere behind them and plenty of dark navy atmosphere. No captions, typography, watermarks or additional flags. This is a conceptual invitation visual, not documentary evidence of a venue booking.
+
+LOGO
+
+The supplied logo was copied unchanged to site/assets/robot-mile-logo.png. Its navy, silver, yellow, and red colors already match the site. No image-generation edit was applied to the logo.

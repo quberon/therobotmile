@@ -1,0 +1,13 @@
+{
+  "name": "the-robot-mile",
+  "version": "1.2.0",
+  "private": true,
+  "description": "The Robot Mile static website — unpublished preview",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "build:release": "node scripts/build.mjs --release"
+  }
+}
